@@ -4,4 +4,4 @@
 
 # One-Line Language Roast
 
-TypeScript: the only language whose killer feature is apologizing for JavaScript — one `any` at a time.
+TypeScript: JavaScript in a suit, apologizing for itself one `any` at a time.
