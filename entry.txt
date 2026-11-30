@@ -1,0 +1,1 @@
+TypeScript: JavaScript in a suit, apologizing for itself one `any` at a time.
